@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"name": "PrograMaria",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "PrograMaria"
+	}
+}
